@@ -118,12 +118,12 @@ Worker（`web/server/worker.ts`）で答える**。ページは SSG のまま
   プラグインを呼ぶだけで、`jsr:` / `deno.json` の imports
   を解決できない）。代わりに `deno bundle` で `worker.ts` を
   `web/worker-dist/worker.js` にまとめ、 `web/server/cf_build.ts` が `web/dist`
-  と合わせて Build Output Specification （`.cloudflare/output/v0`）を書く。
+  と合わせて Build Output Specification （`.cloudflare/output/v1`）を書く。
 - デプロイ:
   `deno task cf deploy --prebuilt --secrets-file …`（`.github/workflows/cloudflare.yml`。
   アカウント ID は秘密ではないので `cloudflare.config.ts` の `accountId`
-  に書く）。`cf` は beta で Build Output Specification は
-  `v0`（草案）。上げるときは `deno task cf deploy --prebuilt --dry-run`
+  に書く）。`cf` は 1.0 系の RC で Build Output Specification は
+  `v1`。上げるときは `deno task cf deploy --prebuilt --dry-run`
   が通ることを確認する。
 - Worker が使うのは `web/server/worker.ts` から辿れるコードだけ。API を足したら
   `worker.ts` にも配線する（`router.tsx` だけに足すと Cloudflare に出ない）。
