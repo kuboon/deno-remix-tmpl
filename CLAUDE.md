@@ -163,7 +163,7 @@ Deno で catch 不能なエラーになる)。env は top-level await
   - `cf build` は Wrangler か Vite プラグインを呼ぶだけで `jsr:` を解決できない
     ので使わない。`deno bundle` で作った Worker (`web/worker-dist/worker.js`) と
     `web/dist` を `web/server/cf_build.ts` が Build Output Specification
-    (`.cloudflare/output/v0`) に並べ、`cf deploy --prebuilt` でアップロードする
+    (`.cloudflare/output/v1`) に並べ、`cf deploy --prebuilt` でアップロードする
     (`deno task cf ...` が `npm:cf` の実行)。
   - 両 router（`router.tsx` と `worker.ts`）に `@remix-run/cop-middleware` の
     `cop()` を入れてある。`Sec-Fetch-Site` / `Origin` で、クロスオリジンの

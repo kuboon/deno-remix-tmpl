@@ -1,12 +1,11 @@
 # web/tests — ブラウザ smoke
 
 opt-in のブラウザテスト。デフォルトの `deno task test`
-には含まれず、`deno
-task test:browser` で明示的に起動する。 lightpanda
-バイナリは `deno task lightpanda:install` で取得する (@lightpanda/browser 1.6
-以降は install 時に自動取得しない。CI も同じ手順)。 nightly
-ではなくリリース版（ルートの `deno.json` のタスクに書いた版）に固定
-してある。上げるときは lightpanda-io/browser のタグを見てそこを書き換える。
+には含まれず、`deno task test:browser` で明示的に起動する。 lightpanda
+バイナリは @lightpanda/browser 2.x がプラットフォーム別パッケージ
+（`@lightpanda/browser-linux-x64` など）として同梱するので、別途の取得手順は
+要らない。バイナリの版は @lightpanda/browser の版で決まる（nightly
+ではない）。別の版を使いたいときは `LIGHTPANDA_EXECUTABLE_PATH` で指す。
 
 ## 前提
 
