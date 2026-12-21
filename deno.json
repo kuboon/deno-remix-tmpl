@@ -50,8 +50,8 @@
     "jsxImportSource": "@remix-run/component"
   },
   "imports": {
-    "@cloudflare/build-output-utils": "npm:@cloudflare/build-output-utils@1.0.0-rc.9",
-    "@cloudflare/config": "npm:@cloudflare/config@1.0.0-rc.8",
+    "@cloudflare/build-output-utils": "npm:@cloudflare/build-output-utils@1.0.4",
+    "@cloudflare/config": "npm:@cloudflare/config@1.3.0",
     "@kuboon/dpop": "jsr:@kuboon/dpop@^0.3.0",
     "@kuboon/kv": "jsr:@kuboon/kv@^0.4.0",
     "@kuboon/md": "jsr:@kuboon/md@^0.9.0",
@@ -76,7 +76,7 @@
     "@std/assert": "jsr:@std/assert@^1.0.19",
     "@std/front-matter": "jsr:@std/front-matter@^1.0.9",
     "canvaskit-wasm": "npm:canvaskit-wasm@^0.42.0",
-    "cf": "npm:cf@1.0.0-rc.9",
+    "cf": "npm:cf@1.2.0",
     "jose": "jsr:@panva/jose@^6.3.1",
     "puppeteer-core": "npm:puppeteer-core@^26.0.0"
   },
